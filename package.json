@@ -1,0 +1,11 @@
+{
+  "name": "task-management-system",
+  "version": "1.0.0",
+  "description": "Full Stack Task Management Platform with Authentication",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install --prefix server && npm install --prefix client"
+  },
+  "license": "MIT"
+}
